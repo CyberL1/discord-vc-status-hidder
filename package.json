@@ -1,0 +1,30 @@
+{
+  "name": "discord-vc-status-hidder",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --experimental-strip-types src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CyberL1/discorrd-vc-status-hidder.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/CyberL1/discorrd-vc-status-hidder/issues"
+  },
+  "homepage": "https://github.com/CyberL1/discorrd-vc-status-hidder#readme",
+  "dependencies": {
+    "@discordjs/voice": "^0.19.1",
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.3.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.4.7",
+    "@types/node": "^25.5.0"
+  }
+}
